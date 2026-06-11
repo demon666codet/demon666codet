@@ -2,52 +2,53 @@
 
 <div align="center">
 
-### 🚀 Building Enterprise SaaS Solutions & AI-Powered Platforms
+### 🚀 Full Stack разработчик (Node.js / React) — SaaS и плащания
 
-**[Profile](#) • [Projects](#) • [Get in Touch](#)**
+**[Профил](#) • [Проекти](#) • [Контакт](#)**
 
 </div>
 
 ---
 
-## 🎯 About Me
+## 🎯 За мен
 
-I'm a passionate full-stack developer focused on building scalable enterprise SaaS platforms with modern technology stacks. I specialize in creating intelligent systems that combine AI capabilities with robust business infrastructure.
+Аз съм Full Stack разработчик, фокусиран върху изграждането на мащабируеми Enterprise SaaS платформи с модерен технологичен стек. Специализирам в интегриране на AI функции, надеждни системи за плащания и потребителски панели за управление на хостинг и абонаменти.
 
-Currently working on **onlinehub-saas** — an enterprise platform featuring AI funnels, intelligent automation, integrated Stripe billing, and comprehensive hosting dashboards.
-
----
-
-## 💻 What I Do
-
-- **Enterprise SaaS Development** — Building production-grade platforms with scalable architecture
-- **AI Integration** — Implementing AI funnels and intelligent automation systems
-- **Payment Systems** — Integrating Stripe billing and subscription management
-- **Dashboard Design** — Creating intuitive hosting and analytics dashboards
-- **Full-Stack Development** — From backend infrastructure to responsive frontend experiences
+В момента работя по **onlinehub-saas** — enterprise платформа с AI funnels, интелигентна автоматизация, интеграция със Stripe за плащания и детайлен hosting dashboard.
 
 ---
 
-## 🛠️ Tech Stack
+## 💻 Какво правя
+
+- **Разработка на Enterprise SaaS** — изграждане на production-ready платформи с мащабируема архитектура
+- **Инте��рация на AI** — вграждане на AI funnels и интелигентни автоматизации
+- **Системи за плащане** — интеграция със Stripe и управление на абонаменти
+- **Дизайн на dashboards** — интуитивни hosting и analytics панели
+- **Full-Stack разработка** — backend, frontend и инфраструктура
+
+---
+
+## 🛠️ Технологичен стек (примерен)
 
 **Backend:**
-- Node.js / Python
-- Database Design & Optimization
-- API Architecture & RESTful Design
+- Node.js, Express
+- Python (по избор)
+- PostgreSQL / MongoDB
+- REST / GraphQL
 
 **Frontend:**
-- Modern Web Technologies
-- Responsive UI/UX
-- Dashboard & Analytics
+- React, Next.js
+- TypeScript
+- Responsive UI / Dashboard компоненти
 
 **DevOps & Cloud:**
-- Hosting & Deployment
-- Infrastructure Management
-- CI/CD Pipelines
+- Docker, Kubernetes
+- CI/CD (GitHub Actions)
+- Cloud hosting (AWS / DigitalOcean / Hetzner)
 
 ---
 
-## 📦 Featured Projects
+## 📦 Featured project
 
 ### 🌟 onlinehub-saas
 An enterprise SaaS platform featuring:
@@ -58,21 +59,20 @@ An enterprise SaaS platform featuring:
 
 ---
 
-## 📈 Stats & Activity
+## 📈 GitHub статистики
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=demon666codet&show_icons=true&theme=dark)
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Контакт
 
-I'm always interested in discussing:
-- Enterprise SaaS architecture
-- AI integration challenges
-- Scalable system design
-- Open-source collaboration
+Отворен съм за разгово��и по:
+- Архитектура на SaaS продукти
+- Интегриране на AI решения
+- Мащабируеми системи и плащания
 
-**Feel free to reach out:**
+**Свържете се с мен:**
 - 💌 Email: [your-email@example.com]
 - 🐦 Twitter: [@yourhandle]
 - 💼 LinkedIn: [your-profile]
@@ -80,16 +80,16 @@ I'm always interested in discussing:
 
 ---
 
-## 📝 Latest Thoughts
+## 📝 Блог / Мисли
 
-*Sharing insights on SaaS development, AI integration, and scalable architecture*
+*Споделям опит по SaaS разработка, архитектури и интеграция на AI.*
 
 ---
 
 <div align="center">
 
-⭐ If you find my work interesting, consider starring my repositories!
+⭐ Ако харесвате работата ми — дайте звезда на репозиториите!
 
-**Made with ❤️ by demon666codet**
+**Създадено с ❤️ от demon666codet**
 
 </div>
